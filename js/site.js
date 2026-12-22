@@ -9,7 +9,12 @@ const mobileMenu = document.getElementById('mobile-menu');
 
 function syncHeaderOffset() {
   if (!header) return;
-  document.body.style.paddingTop = `${header.offsetHeight}px`;
+  const bar = header.querySelector(':scope > div > div');
+  const border = parseFloat(getComputedStyle(header).borderBottomWidth) || 0;
+  const height = bar
+    ? Math.round(bar.getBoundingClientRect().height + border)
+    : header.offsetHeight;
+  document.body.style.paddingTop = `${height}px`;
 }
 
 syncHeaderOffset();
