@@ -57,9 +57,9 @@
           /></a>
           <nav class="hidden lg:flex items-center gap-7">
             <a href="./index.html" class="nav-link">Home</a>
-            <a href="./index.html#about" class="nav-link">About</a>
-            <a href="./index.html#products" class="nav-link active">Products</a>
-            <a href="./index.html#expertise" class="nav-link">Expertise</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./products.html" class="nav-link active">Products</a>
+            <a href="./expertise.html" class="nav-link">Expertise</a>
             <a href="./contact.html" class="nav-link">Contact</a>
             <a href="tel:+918806684842" class="btn btn-brand !py-2.5 !px-5"
               >Call Now</a
@@ -85,17 +85,17 @@
               >Home</a
             >
             <a
-              href="./index.html#about"
+              href="./about.html"
               class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream"
               >About</a
             >
             <a
-              href="./index.html#products"
+              href="./products.html"
               class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream"
               >Products</a
             >
             <a
-              href="./index.html#expertise"
+              href="./expertise.html"
               class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream"
               >Expertise</a
             >
@@ -114,12 +114,48 @@
       </div>
     </header>
 
-    <section class="py-12 md:py-16">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <a href="./index.html#products" class="text-sm font-semibold text-green"
-          >Back to products</a
+    <section
+      id="product-hero"
+      class="relative min-h-[calc(100svh-88px)] flex items-end md:items-center overflow-hidden"
+    >
+      <div class="absolute inset-0">
+        <img
+          src="./images/banana-hero.webp"
+          alt="Bunch of fresh green bananas on the plant"
+          class="w-full h-full object-cover"
+          loading="lazy"
+        />
+        <div class="hero-overlay absolute inset-0"></div>
+      </div>
+      <div
+        class="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24"
+      >
+        <div class="eyebrow" data-aos="fade-down">
+          <span class="pulse-wrap" aria-hidden="true"
+            ><span class="pulse-dot"></span
+          ></span>
+          G9 / Grand Naine
+        </div>
+        <h1
+          class="font-display mt-5 text-5xl sm:text-6xl md:text-7xl text-white leading-[0.95] max-w-2xl"
+          data-aos="zoom-in"
+          data-aos-delay="80"
         >
-        <div class="mt-6 grid lg:grid-cols-2 gap-10 items-center">
+          Fresh Cavendish <span class="text-gold">Bananas</span>
+        </h1>
+        <p
+          class="mt-5 max-w-xl text-white/85 text-base sm:text-lg leading-relaxed"
+          data-aos="fade-right"
+          data-aos-delay="160"
+        >
+          Premium G9 / Grand Naine bananas sourced from Maharashtra, India.
+        </p>
+      </div>
+    </section>
+
+    <section id="about-product" class="py-16 md:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
           <div data-aos="fade-right">
             <div class="photo-frame">
               <img
@@ -131,11 +167,11 @@
             </div>
           </div>
           <div data-aos="fade-left">
-            <p class="section-kicker">Fresh Fruit</p>
+            <p class="section-kicker">About the Product</p>
             <div class="gold-rule mt-3 mb-4"></div>
-            <h1 class="font-display text-4xl sm:text-5xl text-navy">
+            <h2 class="font-display text-4xl sm:text-5xl text-navy">
               Fresh Cavendish Bananas
-            </h1>
+            </h2>
             <p class="text-green font-semibold mt-2">G9 / Grand Naine</p>
             <p class="mt-5 text-slate-600 leading-relaxed">
               Procured directly from established banana plantations in
@@ -152,31 +188,107 @@
             >
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="mt-12 grid md:grid-cols-2 gap-5">
+    <section id="specifications" class="py-20 md:py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10" data-aos="fade-down">
+          <h2 class="font-display text-4xl sm:text-5xl text-navy leading-tight">
+            Product Specifications
+          </h2>
+          <div
+            class="gold-rule mt-4 mx-auto"
+            style="background: linear-gradient(90deg, transparent, #c9a24a, transparent); width: 72px"
+          ></div>
+        </div>
+        <div class="spec-wrap max-w-3xl mx-auto" data-aos="fade-up">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">Parameter</th>
+                <th scope="col">Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Variety</th>
+                <td>G9 / Grand Naine</td>
+              </tr>
+              <tr>
+                <th scope="row">Harvest Maturity</th>
+                <td>75–80%</td>
+              </tr>
+              <tr>
+                <th scope="row">Cluster Size</th>
+                <td>4, 5 and 6 hands</td>
+              </tr>
+              <tr>
+                <th scope="row">Finger Length</th>
+                <td>Uniform</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="quality-packaging" class="pt-20 md:pt-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid md:grid-cols-2 gap-5">
           <article
-            class="bg-white rounded-2xl p-6 shadow-sm border border-navy/5"
-            data-aos="fade-up"
+            class="rounded-[24px] bg-navy text-white p-7 md:p-8"
+            data-aos="fade-right"
           >
-            <h2 class="font-display text-3xl text-navy">Specifications</h2>
-            <ul class="mt-4 space-y-2 text-slate-600">
-              <li>4, 5, and 6-hand clusters</li>
-              <li>Uniform finger length</li>
-              <li>Washed and fungicide-treated</li>
-              <li>Pre-cooled and packed under cold-chain protocols</li>
+            <h2 class="font-display text-4xl">Quality &amp; Handling</h2>
+            <div class="gold-rule mt-4 mb-6"></div>
+            <ul class="check-list space-y-4 text-white/85 leading-relaxed">
+              <li>Carefully harvested at green maturity.</li>
+              <li>Washed and fungicide-treated.</li>
+              <li>Pre-cooled before packing.</li>
+              <li>Handled under cold-chain protocols.</li>
             </ul>
           </article>
           <article
-            class="bg-white rounded-2xl p-6 shadow-sm border border-navy/5"
-            data-aos="fade-up"
-            data-aos-delay="80"
+            class="rounded-[24px] bg-navy text-white p-7 md:p-8"
+            data-aos="fade-left"
+            data-aos-delay="100"
           >
-            <h2 class="font-display text-3xl text-navy">Packaging</h2>
-            <p class="mt-4 text-slate-600 leading-relaxed">
-              13 kg / 13.5 kg ventilated 5-ply export corrugated fiberboard
-              (CFB) boxes with food-grade liners and ethylene absorbers.
-            </p>
+            <h2 class="font-display text-4xl">Packaging Options</h2>
+            <div class="gold-rule mt-4 mb-6"></div>
+            <ul class="check-list space-y-4 text-white/85 leading-relaxed">
+              <li>13 kg / 13.5 kg export boxes</li>
+              <li>5-ply corrugated boxes</li>
+              <li>Food-grade liners</li>
+              <li>Ethylene absorbers</li>
+            </ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="product-cta" class="py-20 md:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div
+          class="relative overflow-hidden rounded-[28px] shadow-xl"
+          data-aos="zoom-in"
+        >
+          <img
+            src="./images/expertise-logistics.jpg"
+            alt="Container vessel at an export port"
+            class="absolute inset-0 w-full h-full object-cover"
+            loading="lazy"
+          />
+          <div class="hero-overlay absolute inset-0"></div>
+          <div class="relative z-10 text-center px-6 py-14 md:py-20">
+            <h2
+              class="font-display text-4xl sm:text-5xl text-white leading-tight text-balance max-w-2xl mx-auto"
+            >
+              Interested in exporting fresh Indian Cavendish bananas?
+            </h2>
+            <p class="mt-4 text-white/85 text-base sm:text-lg">Get in touch with us.</p>
+            <a href="./contact.html" class="btn btn-brand mt-8">Contact Us</a>
+          </div>
         </div>
       </div>
     </section>
@@ -197,21 +309,46 @@
               Premium agro exporters of Kabuli Chana, Cavendish Bananas, and
               Banana Leaf from India.
             </p>
+            <h4 class="mt-6 text-white font-semibold">Follow Us</h4>
+            <div class="mt-3 flex gap-3">
+              <a
+                href="https://www.facebook.com/profile.php?id=61598062268553"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+                aria-label="HMS GLOBAL EXIM on Facebook"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z" /></svg>
+              </a>
+              <a
+                href="https://www.instagram.com/hmsglobalexim/"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+                aria-label="HMS GLOBAL EXIM on Instagram"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
           </div>
           <div>
             <h4 class="text-white font-semibold mb-4">Quick Links</h4>
             <ul class="space-y-2 text-sm">
               <li><a href="./index.html" class="hover:text-gold">Home</a></li>
               <li>
-                <a href="./index.html#about" class="hover:text-gold">About</a>
+                <a href="./about.html" class="hover:text-gold">About</a>
               </li>
               <li>
-                <a href="./index.html#products" class="hover:text-gold"
+                <a href="./products.html" class="hover:text-gold"
                   >Products</a
                 >
               </li>
               <li>
-                <a href="./index.html#expertise" class="hover:text-gold"
+                <a href="./expertise.html" class="hover:text-gold"
                   >Expertise</a
                 >
               </li>

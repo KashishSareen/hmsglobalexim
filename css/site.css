@@ -23,6 +23,10 @@ body {
   padding-top: 78px;
 }
 
+/* Side animations start off-screen; clip them inside each section. */
+section,
+footer { overflow-x: clip; }
+
 section[id] { scroll-margin-top: 100px; }
 
 .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
@@ -281,6 +285,78 @@ section[id] { scroll-margin-top: 100px; }
   background: linear-gradient(135deg, #1B499B 0%, #1E7A46 100%);
   color: #fff;
   flex-shrink: 0;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 2rem;
+}
+.check-list li::before {
+  content: '';
+  position: absolute;
+  left: 0.35rem;
+  top: 0.3rem;
+  width: 0.45rem;
+  height: 0.8rem;
+  border: solid var(--gold);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.value-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.75rem 0.75rem;
+  text-align: center;
+}
+.value-card h3 { line-height: 1.15; }
+
+.spec-wrap {
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid rgba(12, 42, 90, 0.1);
+  box-shadow: 0 14px 32px rgba(12, 42, 90, 0.08);
+}
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.spec-table th,
+.spec-table td {
+  padding: 1rem 1.1rem;
+  vertical-align: top;
+}
+.spec-table thead th {
+  background: var(--navy);
+  color: #fff;
+  font-weight: 600;
+}
+.spec-table tbody tr:nth-child(odd) { background: var(--cream); }
+.spec-table tbody th {
+  width: 42%;
+  color: var(--navy);
+  font-weight: 600;
+}
+.spec-table tbody td { color: #475569; }
+
+.social-link {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+.social-link:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy);
 }
 
 @media (min-width: 640px) {

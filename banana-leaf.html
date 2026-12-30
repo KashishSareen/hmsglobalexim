@@ -32,9 +32,9 @@
         <a href="./index.html" class="shrink-0"><img src="./images/hms_global_logo.jpg" alt="HMS GLOBAL EXIM" class="brand-logo"  loading="lazy" /></a>
         <nav class="hidden lg:flex items-center gap-7">
           <a href="./index.html" class="nav-link">Home</a>
-          <a href="./index.html#about" class="nav-link">About</a>
-          <a href="./index.html#products" class="nav-link active">Products</a>
-          <a href="./index.html#expertise" class="nav-link">Expertise</a>
+          <a href="./about.html" class="nav-link">About</a>
+          <a href="./products.html" class="nav-link active">Products</a>
+          <a href="./expertise.html" class="nav-link">Expertise</a>
           <a href="./contact.html" class="nav-link">Contact</a>
           <a href="tel:+918806684842" class="btn btn-brand !py-2.5 !px-5">Call Now</a>
         </nav>
@@ -43,9 +43,9 @@
       <div id="mobile-menu" class="lg:hidden rounded-2xl bg-white shadow-lg border border-navy/5">
         <div class="flex flex-col p-3 gap-1">
           <a href="./index.html" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">Home</a>
-          <a href="./index.html#about" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">About</a>
-          <a href="./index.html#products" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">Products</a>
-          <a href="./index.html#expertise" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">Expertise</a>
+          <a href="./about.html" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">About</a>
+          <a href="./products.html" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">Products</a>
+          <a href="./expertise.html" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">Expertise</a>
           <a href="./contact.html" class="mobile-link px-4 py-3 rounded-xl text-navy font-medium hover:bg-cream">Contact</a>
           <a href="tel:+918806684842" class="mobile-link btn btn-brand mx-2 my-2">Call Now</a>
         </div>
@@ -53,19 +53,57 @@
     </div>
   </header>
 
-  <section class="py-12 md:py-16">
+  <section
+    id="product-hero"
+    class="relative min-h-[calc(100svh-88px)] flex items-end md:items-center overflow-hidden"
+  >
+    <div class="absolute inset-0">
+      <img
+        src="./images/leaf-hero.webp"
+        alt="Fresh green banana leaves"
+        class="w-full h-full object-cover"
+        loading="lazy"
+      />
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+    <div
+      class="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24"
+    >
+      <div class="eyebrow" data-aos="fade-down">
+        <span class="pulse-wrap" aria-hidden="true"
+          ><span class="pulse-dot"></span
+        ></span>
+        Culinary &amp; Hospitality
+      </div>
+      <h1
+        class="font-display mt-5 text-5xl sm:text-6xl md:text-7xl text-white leading-[0.95] max-w-2xl"
+        data-aos="zoom-in"
+        data-aos-delay="80"
+      >
+        Fresh Banana <span class="text-gold">Leaf</span>
+      </h1>
+      <p
+        class="mt-5 max-w-xl text-white/85 text-base sm:text-lg leading-relaxed"
+        data-aos="fade-right"
+        data-aos-delay="160"
+      >
+        Fresh, carefully selected banana leaves for international culinary and hospitality markets.
+      </p>
+    </div>
+  </section>
+
+  <section id="about-product" class="py-16 md:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <a href="./index.html#products" class="text-sm font-semibold text-green">Back to products</a>
-      <div class="mt-6 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
         <div data-aos="fade-right">
           <div class="photo-frame">
             <img src="./images/product-leaf.jpg" alt="Fresh green banana leaf" class="w-full aspect-[4/3] object-cover"  loading="lazy" />
           </div>
         </div>
         <div data-aos="fade-left">
-          <p class="section-kicker">Specialty Fresh</p>
+          <p class="section-kicker">About the Product</p>
           <div class="gold-rule mt-3 mb-4"></div>
-          <h1 class="font-display text-4xl sm:text-5xl text-navy">Fresh Banana Leaf</h1>
+          <h2 class="font-display text-4xl sm:text-5xl text-navy">Fresh Banana Leaf</h2>
           <p class="text-green font-semibold mt-2">Culinary & hospitality grade</p>
           <p class="mt-5 text-slate-600 leading-relaxed">
             Carefully harvested, cleaned, and graded vibrant green banana leaf tailored for international culinary, hospitality, catering, and ethnic retail markets.
@@ -73,21 +111,110 @@
           <a href="https://wa.me/918806684842?text=Inquiry%20from%20website%20for%20Banana%20Leaf" target="_blank" rel="noopener" class="btn btn-brand mt-7">Enquire Now</a>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="mt-12 grid md:grid-cols-2 gap-5">
-        <article class="bg-white rounded-2xl p-6 shadow-sm border border-navy/5" data-aos="fade-up">
-          <h2 class="font-display text-3xl text-navy">Specifications</h2>
-          <ul class="mt-4 space-y-2 text-slate-600">
-            <li>Uniform leaf dimensions</li>
-            <li>Intact, tear-free structure</li>
-            <li>Hygienic washing</li>
-            <li>Moisture-retaining handling for air or sea transit</li>
+  <section id="specifications" class="py-20 md:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10" data-aos="fade-down">
+        <h2 class="font-display text-4xl sm:text-5xl text-navy leading-tight">
+          Product Specifications
+        </h2>
+        <div
+          class="gold-rule mt-4 mx-auto"
+          style="background: linear-gradient(90deg, transparent, #c9a24a, transparent); width: 72px"
+        ></div>
+      </div>
+      <div class="spec-wrap max-w-3xl mx-auto" data-aos="fade-up">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th scope="col">Parameter</th>
+              <th scope="col">Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Product</th>
+              <td>Fresh Banana Leaf</td>
+            </tr>
+            <tr>
+              <th scope="row">Grade</th>
+              <td>Culinary &amp; Hospitality</td>
+            </tr>
+            <tr>
+              <th scope="row">Appearance</th>
+              <td>Vibrant Green</td>
+            </tr>
+            <tr>
+              <th scope="row">Dimensions</th>
+              <td>Uniform</td>
+            </tr>
+            <tr>
+              <th scope="row">Structure</th>
+              <td>Intact and Tear-Free</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality-packaging" class="pt-20 md:pt-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-2 gap-5">
+        <article
+          class="rounded-[24px] bg-navy text-white p-7 md:p-8"
+          data-aos="fade-right"
+        >
+          <h2 class="font-display text-4xl">Quality &amp; Handling</h2>
+          <div class="gold-rule mt-4 mb-6"></div>
+          <ul class="check-list space-y-4 text-white/85 leading-relaxed">
+            <li>Carefully harvested and graded.</li>
+            <li>Hygienically washed.</li>
+            <li>Moisture-retaining handling.</li>
+            <li>Suitable for air or sea transit.</li>
           </ul>
         </article>
-        <article class="bg-white rounded-2xl p-6 shadow-sm border border-navy/5" data-aos="fade-up" data-aos-delay="80">
-          <h2 class="font-display text-3xl text-navy">Packaging</h2>
-          <p class="mt-4 text-slate-600 leading-relaxed">Export-grade ventilated corrugated cartons with protective inner lining, customized to buyer volume requirements.</p>
+        <article
+          class="rounded-[24px] bg-navy text-white p-7 md:p-8"
+          data-aos="fade-left"
+          data-aos-delay="100"
+        >
+          <h2 class="font-display text-4xl">Packaging Options</h2>
+          <div class="gold-rule mt-4 mb-6"></div>
+          <ul class="check-list space-y-4 text-white/85 leading-relaxed">
+            <li>Export-grade ventilated corrugated cartons</li>
+            <li>Protective inner lining</li>
+            <li>Customized according to buyer volume requirements</li>
+          </ul>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="product-cta" class="py-20 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div
+        class="relative overflow-hidden rounded-[28px] shadow-xl"
+        data-aos="zoom-in"
+      >
+        <img
+          src="./images/expertise-hero.jpg"
+          alt="Container cranes at an export port"
+          class="absolute inset-0 w-full h-full object-cover"
+          loading="lazy"
+        />
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="relative z-10 text-center px-6 py-14 md:py-20">
+          <h2
+            class="font-display text-4xl sm:text-5xl text-white leading-tight text-balance max-w-2xl mx-auto"
+          >
+            Looking for fresh Indian banana leaves?
+          </h2>
+          <p class="mt-4 text-white/85 text-base sm:text-lg">Contact HMS GLOBAL EXIM for enquiries.</p>
+          <a href="./contact.html" class="btn btn-brand mt-8">Contact Us</a>
+        </div>
       </div>
     </div>
   </section>
@@ -98,14 +225,39 @@
         <div>
           <img src="./images/hms_global_logo.jpg" alt="HMS GLOBAL EXIM" class="footer-logo"  loading="lazy" />
           <p class="mt-4 text-sm leading-relaxed max-w-xs">Premium agro exporters of Kabuli Chana, Cavendish Bananas, and Banana Leaf from India.</p>
+          <h4 class="mt-6 text-white font-semibold">Follow Us</h4>
+          <div class="mt-3 flex gap-3">
+            <a
+              href="https://www.facebook.com/profile.php?id=61598062268553"
+              target="_blank"
+              rel="noopener"
+              class="social-link"
+              aria-label="HMS GLOBAL EXIM on Facebook"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z" /></svg>
+            </a>
+            <a
+              href="https://www.instagram.com/hmsglobalexim/"
+              target="_blank"
+              rel="noopener"
+              class="social-link"
+              aria-label="HMS GLOBAL EXIM on Instagram"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+          </div>
         </div>
         <div>
           <h4 class="text-white font-semibold mb-4">Quick Links</h4>
           <ul class="space-y-2 text-sm">
             <li><a href="./index.html" class="hover:text-gold">Home</a></li>
-            <li><a href="./index.html#about" class="hover:text-gold">About</a></li>
-            <li><a href="./index.html#products" class="hover:text-gold">Products</a></li>
-            <li><a href="./index.html#expertise" class="hover:text-gold">Expertise</a></li>
+            <li><a href="./about.html" class="hover:text-gold">About</a></li>
+            <li><a href="./products.html" class="hover:text-gold">Products</a></li>
+            <li><a href="./expertise.html" class="hover:text-gold">Expertise</a></li>
             <li><a href="./contact.html" class="hover:text-gold">Contact</a></li>
           </ul>
         </div>
