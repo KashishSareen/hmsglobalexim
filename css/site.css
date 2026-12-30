@@ -313,6 +313,9 @@ section[id] { scroll-margin-top: 100px; }
   text-align: center;
 }
 .value-card h3 { line-height: 1.15; }
+@media (max-width: 1023px) {
+  .value-card { justify-content: center; }
+}
 
 .spec-wrap {
   overflow: hidden;
